@@ -1,0 +1,105 @@
+selecao1,bandeira1,selecao2,bandeira2,data_hora,cidade,fase
+México,🇲🇽,África do Sul,🇿🇦,11/06/2026 16:00,Cidade do México,Grupo A
+Coreia do Sul,🇰🇷,Repescagem UEFA,🇪🇺,11/06/2026 23:00,Guadalajara,Grupo A
+Canadá,🇨🇦,Repescagem UEFA,🇪🇺,12/06/2026 16:00,Toronto,Grupo B
+EUA,🇺🇸,Paraguai,🇵🇾,12/06/2026 22:00,Los Angeles,Grupo D
+Catar,🇶🇦,Suíça,🇨🇭,13/06/2026 16:00,Santa Clara,Grupo B
+Brasil,🇧🇷,Marrocos,🇲🇦,13/06/2026 19:00,Nova York/Nova Jersey,Grupo C
+Haiti,🇭🇹,Escócia,🏴󠁧󠁢󠁳󠁣󠁴󠁿,13/06/2026 22:00,Boston,Grupo C
+Austrália,🇦🇺,Repescagem UEFA,🇪🇺,14/06/2026 01:00,Vancouver,Grupo D
+Alemanha,🇩🇪,Curaçao,🇨🇼,14/06/2026 14:00,Houston,Grupo E
+Holanda,🇳🇱,Japão,🇯🇵,14/06/2026 17:00,Dallas,Grupo F
+Costa do Marfim,🇨🇮,Equador,🇪🇨,14/06/2026 20:00,Filadélfia,Grupo E
+Repescagem UEFA,🇪🇺,Tunísia,🇹🇳,14/06/2026 22:00,Monterrey,Grupo F
+Espanha,🇪🇸,Cabo Verde,🇨🇻,15/06/2026 13:00,Atlanta,Grupo H
+Bélgica,🇧🇪,Egito,🇪🇬,15/06/2026 16:00,Seattle,Grupo G
+Arábia Saudita,🇸🇦,Uruguai,🇺🇾,15/06/2026 19:00,Miami,Grupo H
+Irã,🇮🇷,Nova Zelândia,🇳🇿,15/06/2026 22:00,Los Angeles,Grupo G
+França,🇫🇷,Senegal,🇸🇳,16/06/2026 16:00,Nova York/Nova Jersey,Grupo I
+Repescagem,🏳️,Noruega,🇳🇴,16/06/2026 19:00,Boston,Grupo I
+Argentina,🇦🇷,Argélia,🇩🇿,16/06/2026 22:00,Kansas City,Grupo J
+Áustria,🇦🇹,Jordânia,🇯🇴,17/06/2026 01:00,Santa Clara,Grupo J
+Portugal,🇵🇹,Repescagem,🏳️,17/06/2026 14:00,Houston,Grupo K
+Inglaterra,🏴󠁧󠁢󠁥󠁮󠁧󠁿,Croácia,🇭🇷,17/06/2026 17:00,Dallas,Grupo L
+Gana,🇬🇭,Panamá,🇵🇦,17/06/2026 20:00,Toronto,Grupo L
+Uzbequistão,🇺🇿,Colômbia,🇨🇴,17/06/2026 21:00,Cidade do México,Grupo K
+Repescagem UEFA,🇪🇺,África do Sul,🇿🇦,18/06/2026 13:00,Atlanta,Grupo A
+Suíça,🇨🇭,Repescagem UEFA,🇪🇺,18/06/2026 16:00,Los Angeles,Grupo B
+Canadá,🇨🇦,Catar,🇶🇦,18/06/2026 19:00,Vancouver,Grupo B
+México,🇲🇽,Coreia do Sul,🇰🇷,18/06/2026 22:00,Guadalajara,Grupo A
+EUA,🇺🇸,Austrália,🇦🇺,19/06/2026 16:00,Seattle,Grupo D
+Escócia,🏴󠁧󠁢󠁳󠁣󠁴󠁿,Marrocos,🇲🇦,19/06/2026 19:00,Boston,Grupo C
+Brasil,🇧🇷,Haiti,🇭🇹,19/06/2026 22:00,Filadélfia,Grupo C
+Repescagem UEFA,🇪🇺,Paraguai,🇵🇾,20/06/2026 01:00,Santa Clara,Grupo D
+Holanda,🇳🇱,Repescagem UEFA,🇪🇺,20/06/2026 14:00,Houston,Grupo F
+Alemanha,🇩🇪,Costa do Marfim,🇨🇮,20/06/2026 17:00,Toronto,Grupo E
+Equador,🇪🇨,Curaçao,🇨🇼,20/06/2026 21:00,Kansas City,Grupo E
+Tunísia,🇹🇳,Japão,🇯🇵,20/06/2026 23:00,Monterrey,Grupo F
+Espanha,🇪🇸,Arábia Saudita,🇸🇦,21/06/2026 13:00,Atlanta,Grupo H
+Bélgica,🇧🇪,Irã,🇮🇷,21/06/2026 16:00,Los Angeles,Grupo G
+Uruguai,🇺🇾,Cabo Verde,🇨🇻,21/06/2026 19:00,Miami,Grupo H
+Nova Zelândia,🇳🇿,Egito,🇪🇬,21/06/2026 22:00,Vancouver,Grupo G
+Argentina,🇦🇷,Áustria,🇦🇹,22/06/2026 14:00,Dallas,Grupo J
+França,🇫🇷,Repescagem,🏳️,22/06/2026 18:00,Filadélfia,Grupo I
+Noruega,🇳🇴,Senegal,🇸🇳,22/06/2026 21:00,Nova York/Nova Jersey,Grupo I
+Jordânia,🇯🇴,Argélia,🇩🇿,23/06/2026 00:00,Santa Clara,Grupo J
+Portugal,🇵🇹,Uzbequistão,🇺🇿,23/06/2026 14:00,Houston,Grupo K
+Inglaterra,🏴󠁧󠁢󠁥󠁮󠁧󠁿,Gana,🇬🇭,23/06/2026 17:00,Boston,Grupo L
+Panamá,🇵🇦,Croácia,🇭🇷,23/06/2026 20:00,Toronto,Grupo L
+Colômbia,🇨🇴,Repescagem,🏳️,23/06/2026 23:00,Guadalajara,Grupo K
+Suíça,🇨🇭,Canadá,🇨🇦,24/06/2026 16:00,Vancouver,Grupo B
+Repescagem UEFA,🇪🇺,Catar,🇶🇦,24/06/2026 16:00,Seattle,Grupo B
+Escócia,🏴󠁧󠁢󠁳󠁣󠁴󠁿,Brasil,🇧🇷,24/06/2026 19:00,Miami,Grupo C
+Marrocos,🇲🇦,Haiti,🇭🇹,24/06/2026 19:00,Atlanta,Grupo C
+Repescagem UEFA,🇪🇺,México,🇲🇽,24/06/2026 20:00,Cidade do México,Grupo A
+África do Sul,🇿🇦,Coreia do Sul,🇰🇷,24/06/2026 22:00,Monterrey,Grupo A
+Equador,🇪🇨,Alemanha,🇩🇪,25/06/2026 17:00,Nova York/Nova Jersey,Grupo E
+Curaçao,🇨🇼,Costa do Marfim,🇨🇮,25/06/2026 17:00,Filadélfia,Grupo E
+Japão,🇯🇵,Repescagem UEFA,🇪🇺,25/06/2026 20:00,Dallas,Grupo F
+Tunísia,🇹🇳,Holanda,🇳🇱,25/06/2026 20:00,Kansas City,Grupo F
+EUA,🇺🇸,Repescagem UEFA,🇪🇺,25/06/2026 23:00,Los Angeles,Grupo D
+Paraguai,🇵🇾,Austrália,🇦🇺,25/06/2026 23:00,Santa Clara,Grupo D
+Noruega,🇳🇴,França,🇫🇷,26/06/2026 16:00,Boston,Grupo I
+Senegal,🇸🇳,Repescagem,🏳️,26/06/2026 16:00,Toronto,Grupo I
+Cabo Verde,🇨🇻,Arábia Saudita,🇸🇦,26/06/2026 21:00,Houston,Grupo H
+Uruguai,🇺🇾,Espanha,🇪🇸,26/06/2026 21:00,Guadalajara,Grupo H
+Egito,🇪🇬,Irã,🇮🇷,27/06/2026 00:00,Seattle,Grupo G
+Nova Zelândia,🇳🇿,Bélgica,🇧🇪,27/06/2026 00:00,Vancouver,Grupo G
+Panamá,🇵🇦,Inglaterra,🏴󠁧󠁢󠁥󠁮󠁧󠁿,27/06/2026 18:00,Nova York/Nova Jersey,Grupo L
+Croácia,🇭🇷,Gana,🇬🇭,27/06/2026 18:00,Filadélfia,Grupo L
+Colômbia,🇨🇴,Portugal,🇵🇹,27/06/2026 20:30,Miami,Grupo K
+Repescagem,🏳️,Uzbequistão,🇺🇿,27/06/2026 20:30,Atlanta,Grupo K
+Argélia,🇩🇿,Áustria,🇦🇹,27/06/2026 23:00,Kansas City,Grupo J
+Jordânia,🇯🇴,Argentina,🇦🇷,27/06/2026 23:00,Dallas,Grupo J
+Vencedor,🏆,Vencedor,🏆,28/06/2026 12:00,Los Angeles,32-avos de Final (Jogo 73)
+Vencedor,🏆,Vencedor,🏆,29/06/2026 12:00,Boston,32-avos de Final (Jogo 74)
+Vencedor,🏆,Vencedor,🏆,29/06/2026 12:00,Monterrey,32-avos de Final (Jogo 75)
+Vencedor,🏆,Vencedor,🏆,29/06/2026 12:00,Houston,32-avos de Final (Jogo 76)
+Vencedor,🏆,Vencedor,🏆,30/06/2026 12:00,Nova York/Nova Jersey,32-avos de Final (Jogo 77)
+Vencedor,🏆,Vencedor,🏆,30/06/2026 12:00,Dallas,32-avos de Final (Jogo 78)
+Vencedor,🏆,Vencedor,🏆,30/06/2026 12:00,Cidade do México,32-avos de Final (Jogo 79)
+Vencedor,🏆,Vencedor,🏆,01/07/2026 12:00,Atlanta,32-avos de Final (Jogo 80)
+Vencedor,🏆,Vencedor,🏆,01/07/2026 12:00,Santa Clara,32-avos de Final (Jogo 81)
+Vencedor,🏆,Vencedor,🏆,01/07/2026 12:00,Seattle,32-avos de Final (Jogo 82)
+Vencedor,🏆,Vencedor,🏆,02/07/2026 12:00,Toronto,32-avos de Final (Jogo 83)
+Vencedor,🏆,Vencedor,🏆,02/07/2026 12:00,Los Angeles,32-avos de Final (Jogo 84)
+Vencedor,🏆,Vencedor,🏆,02/07/2026 12:00,Vancouver,32-avos de Final (Jogo 85)
+Vencedor,🏆,Vencedor,🏆,03/07/2026 12:00,Miami,32-avos de Final (Jogo 86)
+Vencedor,🏆,Vencedor,🏆,03/07/2026 12:00,Kansas City,32-avos de Final (Jogo 87)
+Vencedor,🏆,Vencedor,🏆,03/07/2026 12:00,Dallas,32-avos de Final (Jogo 88)
+Vencedor,🏆,Vencedor,🏆,04/07/2026 12:00,Filadélfia,Oitavas de Final (Jogo 89)
+Vencedor,🏆,Vencedor,🏆,04/07/2026 12:00,Houston,Oitavas de Final (Jogo 90)
+Vencedor,🏆,Vencedor,🏆,05/07/2026 12:00,Nova York/Nova Jersey,Oitavas de Final (Jogo 91)
+Vencedor,🏆,Vencedor,🏆,05/07/2026 12:00,Cidade do México,Oitavas de Final (Jogo 92)
+Vencedor,🏆,Vencedor,🏆,06/07/2026 12:00,Dallas,Oitavas de Final (Jogo 93)
+Vencedor,🏆,Vencedor,🏆,06/07/2026 12:00,Seattle,Oitavas de Final (Jogo 94)
+Vencedor,🏆,Vencedor,🏆,07/07/2026 12:00,Atlanta,Oitavas de Final (Jogo 95)
+Vencedor,🏆,Vencedor,🏆,07/07/2026 12:00,Vancouver,Oitavas de Final (Jogo 96)
+Vencedor,🏆,Vencedor,🏆,09/07/2026 12:00,Boston,Quartas de Final (Jogo 97)
+Vencedor,🏆,Vencedor,🏆,10/07/2026 12:00,Los Angeles,Quartas de Final (Jogo 98)
+Vencedor,🏆,Vencedor,🏆,12/07/2026 12:00,Miami,Quartas de Final (Jogo 99)
+Vencedor,🏆,Vencedor,🏆,12/07/2026 12:00,Kansas City,Quartas de Final (Jogo 100)
+Vencedor,🏆,Vencedor,🏆,14/07/2026 12:00,Dallas,Semifinal (Jogo 101)
+Vencedor,🏆,Vencedor,🏆,15/07/2026 12:00,Atlanta,Semifinal (Jogo 102)
+Perdedor,🥉,Perdedor,🥉,18/07/2026 12:00,Miami,Terceiro Lugar (Jogo 103)
+Vencedor,🌟,Vencedor,🌟,19/07/2026 12:00,Nova York/Nova Jersey,Final (Jogo 104)
